@@ -30,7 +30,7 @@
     <header><a href="/crewbook/"><img src="/crewbook/favicon.svg" alt="Crewbook"></a><strong>Crewbook</strong><nav class="lang"><a href="#en">English</a> · <a href="#de">Deutsch</a></nav></header>
     <section id="en" lang="en">
     <h1>Privacy policy</h1>
-    <p class="muted">Last updated 21 November 2026</p>
+    <p class="muted">Last updated 29 November 2026</p>
     <p><strong>In short:</strong> Crewbook is a rowing club’s app. Your club decides what is recorded about you; zhware
     runs the service for the club. There are no ads, no tracking and no analytics.</p>
 
@@ -60,6 +60,10 @@
       photos are deleted when the boat leaves the club.</li>
       <li><strong>Club news</strong>: which announcements you have opened, so every device shows the same unread count.
       Whoever posts news sees how many members have read an announcement, and who has not yet.</li>
+      <li><strong>Push notifications</strong> (if you allow them on your phone): the phone’s push token, whether it is
+      an iPhone or Android, and the app’s language, kept with your account; and the news categories you muted. A push
+      carries only the club’s name, the announcement’s title and your number of unread announcements. The token is deleted
+      when you sign out, when Apple or Google reports it no longer valid, or with your account.</li>
       <li><strong>Sign-ups</strong> (if an announcement asks for them): which options you sign up for and when. Everyone the
       announcement is meant for sees who is on the list, in which order and since when; whoever posts news in your club
       also sees who withdrew and when, and can export the list. If the sign-up has a fee, whoever posts news can mark
@@ -91,8 +95,11 @@
       <li><strong>Neon</strong> (Postgres, Frankfurt, eu-central-1): the database.</li>
       <li><strong>Resend</strong>: sends the sign-in and deletion codes, invitations and notices about the club’s plan.</li>
       <li><strong>GitHub</strong>: keeps the nightly encrypted backup of the database for 30 days.</li>
+      <li><strong>Apple</strong> (Apple Push Notification service) and <strong>Google</strong> (Firebase Cloud
+      Messaging): deliver the push notifications to iPhones and Android phones.</li>
     </ul>
-    <p>All four are US companies. The server and the database run in Frankfurt; Resend and GitHub process in the USA.
+    <p>All six are US companies. The server and the database run in Frankfurt; Resend, GitHub, Apple and Google process
+    in the USA.
     Transfers to the USA are covered by the standard contractual clauses in each provider’s data processing
     agreement.</p>
 
@@ -148,7 +155,7 @@
 
     <section id="de" lang="de">
     <h1>Datenschutzerklärung</h1>
-    <p class="muted">Zuletzt aktualisiert am 21. November 2026</p>
+    <p class="muted">Zuletzt aktualisiert am 29. November 2026</p>
     <p><strong>Kurz:</strong> Crewbook ist die App eines Ruderclubs. Dein Club entscheidet, was über dich erfasst wird;
     zhware betreibt den Dienst für den Club. Es gibt keine Werbung, kein Tracking und keine Analyse.</p>
 
@@ -181,6 +188,11 @@
       Aufzeichnung des Clubs; die Fotos werden gelöscht, wenn das Boot den Club verlässt.</li>
       <li><strong>Club-News</strong>: welche Mitteilungen du geöffnet hast, damit jedes Gerät dieselbe Zahl ungelesener
       zeigt. Wer News veröffentlicht, sieht, wie viele Mitglieder eine Mitteilung gelesen haben und wer noch nicht.</li>
+      <li><strong>Push-Mitteilungen</strong> (wenn du sie auf dem Telefon erlaubst): das Push-Token des Telefons, ob es
+      ein iPhone oder Android ist, und die Sprache der App, gespeichert bei deinem Konto; dazu die News-Kategorien, die du
+      stummgeschaltet hast. Eine Push-Mitteilung enthält nur den Namen des Clubs, den Titel der Mitteilung und die Zahl
+      deiner ungelesenen Mitteilungen. Das Token wird gelöscht, wenn du dich abmeldest, wenn Apple oder Google es als
+      ungültig meldet, oder mit deinem Konto.</li>
       <li><strong>Anmeldungen</strong> (wenn eine Mitteilung dazu einlädt): für welche Optionen du dich anmeldest und wann.
       Alle, für die die Mitteilung bestimmt ist, sehen, wer auf der Liste steht, in welcher Reihenfolge und seit wann; wer
       im Club News veröffentlicht, sieht zudem, wer sich abgemeldet hat und wann, und kann die Liste exportieren. Kostet die
@@ -214,9 +226,11 @@
       <li><strong>Resend</strong>: versendet die Anmelde- und Löschcodes, Einladungen und Mitteilungen zum Plan des
       Clubs.</li>
       <li><strong>GitHub</strong>: bewahrt das nächtliche verschlüsselte Backup der Datenbank 30 Tage auf.</li>
+      <li><strong>Apple</strong> (Apple Push Notification service) und <strong>Google</strong> (Firebase Cloud
+      Messaging): stellen die Push-Mitteilungen auf iPhones und Android-Telefone zu.</li>
     </ul>
-    <p>Alle vier sind US-Unternehmen. Server und Datenbank laufen in Frankfurt; Resend und GitHub verarbeiten in den
-    USA. Übermittlungen in die USA sind durch die Standardvertragsklauseln im Auftragsverarbeitungsvertrag des
+    <p>Alle sechs sind US-Unternehmen. Server und Datenbank laufen in Frankfurt; Resend, GitHub, Apple und Google
+    verarbeiten in den USA. Übermittlungen in die USA sind durch die Standardvertragsklauseln im Auftragsverarbeitungsvertrag des
     jeweiligen Anbieters abgesichert.</p>
 
     <h2>Anfragen deines Geräts</h2>
