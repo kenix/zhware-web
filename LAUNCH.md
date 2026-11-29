@@ -171,7 +171,8 @@ GitHub account: `kenix`. DNS: Spaceship. Mail: whatever already serves
 19. **When Trail Trove's iOS build ships:** rebase `trailtrove-next` onto
     `main`, bump its *Effective* date, merge, push, and swap its tag for the
     store link. The app must already link to `zhware.org/trailtrove/` (asked
-    of the Trail Trove session on 2026-10-18).
+    of the Trail Trove session on 2026-10-18). Store link and QR done
+    2026-11-29.
 20. **Retire `sites/trailtrove-web`.** It was never pushed, and its pending
     edits live on `trailtrove-next`. Archive `kenix/wordgarner-web` once the
     redirects have done their job.

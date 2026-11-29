@@ -23,6 +23,12 @@
     .muted { color: var(--muted); font-size: .92rem; }
     section + section { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 2rem; }
     footer { margin-top: 3rem; font-size: .9rem; color: var(--muted); }
+    /* The QR is for a visitor on a computer; on a touch screen the link is the way in. */
+    .get { display: flex; align-items: center; gap: 1.5rem; margin: 1.5rem 0; }
+    .get .store { display: inline-block; padding: .6rem 1.2rem; border-radius: 999px; background: var(--band); color: var(--cream); font-weight: 600; text-decoration: none; }
+    @media (prefers-color-scheme: dark) { .get .store { background: var(--gold); color: var(--band); } }
+    .qr { flex: none; border-radius: 8px; }
+    @media (pointer: coarse) { .qr { display: none; } }
   </style>
 </head>
 <body>
@@ -33,6 +39,14 @@
     daylight, steps, and trail recording that is light on battery. Everything stays on your device.</p>
     <p lang="de">Trail Trove ist eine kostenlose App für iPhone und Apple Watch und für Android und Wear OS: aktuelle Höhe vom Barometer, Luftdruck,
     Tageslicht, Schritte und eine akkuschonende Trail-Aufzeichnung. Alles bleibt auf deinem Gerät.</p>
+    <div class="get">
+      <div>
+        <p><a class="store" href="https://apps.apple.com/app/id6824574610">App Store</a></p>
+        <p>iPhone and Apple Watch. Android and Wear OS: on Google Play soon.</p>
+        <p lang="de">iPhone und Apple Watch. Android und Wear OS: bald auf Google Play.</p>
+      </div>
+      <img class="qr" src="/trailtrove/app-store-qr.svg" width="132" height="132" alt="QR code for Trail Trove on the App Store / QR-Code für Trail Trove im App Store">
+    </div>
     <ul>
       <li><a href="/trailtrove/support/">Support &amp; FAQ</a></li>
       <li><a href="/trailtrove/privacy/">Privacy policy / Datenschutzerklärung</a></li>
