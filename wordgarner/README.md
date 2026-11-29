@@ -85,8 +85,8 @@ rely on them:
 
 - [ ] Drop store screenshots into `assets/screenshots/` and reference them on
       the landing page (`apps/wordgarner/tool/screenshots.sh` takes them).
-- [ ] Add the App Store and Play links to the landing page once the listings
-      exist.
+- [x] App Store link and QR on the landing page (2026-11-29).
+- [ ] Add the Play link once the listing exists.
 - [ ] Re-read `privacy/index.html` against what the app actually does, and
       answer Play's Data safety form the same way.
 - [ ] Paste the Web3Forms `access_key` into `report/index.html` and send one

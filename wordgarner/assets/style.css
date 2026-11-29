@@ -320,6 +320,13 @@ select {
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0; }
 
+/* The QR is for a visitor on a computer, to scan with the phone; on a
+   touch screen the button is the way in, so the code is hidden there. */
+.get { display: flex; align-items: center; gap: 24px; }
+.get .actions { margin: 16px 0 0; }
+.qr { flex: none; border-radius: 8px; }
+@media (pointer: coarse) { .qr { display: none; } }
+
 /* --------------------------------------------------------- questions */
 
 details {

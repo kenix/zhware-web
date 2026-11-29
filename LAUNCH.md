@@ -167,7 +167,7 @@ GitHub account: `kenix`. DNS: Spaceship. Mail: whatever already serves
     builds already installed. That is a push, so it needs your approval. Keep its DNS record
     for months.
 18. **When Word Garner is released:** on the home page, swap its *Coming
-    soon* tag for the App Store link.
+    soon* tag for the App Store link. Done 2026-11-29.
 19. **When Trail Trove's iOS build ships:** rebase `trailtrove-next` onto
     `main`, bump its *Effective* date, merge, push, and swap its tag for the
     store link. The app must already link to `zhware.org/trailtrove/` (asked
